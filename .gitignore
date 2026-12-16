@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+.aws/
+*.pem
+*.key
+
+# Temporary files and logs
+*.log
+logs/
+.ipynb_checkpoints/
+
+# Operating system
+.DS_Store
+Thumbs.db

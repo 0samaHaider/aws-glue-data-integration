@@ -1,0 +1,10 @@
+﻿{"transaction_id":"T001","customer_id":"C001","product_id":"P001","quantity":1,"transaction_date":"2026-11-01","amount":899.99}
+{"transaction_id":"T002","customer_id":"C002","product_id":"P002","quantity":2,"transaction_date":"2026-11-02","amount":1199.98}
+{"transaction_id":"T003","customer_id":"C003","product_id":"P003","quantity":1,"transaction_date":"2026-11-03","amount":149.50}
+{"transaction_id":"T004","customer_id":"C004","product_id":"P004","quantity":1,"transaction_date":"2026-11-04","amount":249.00}
+{"transaction_id":"T005","customer_id":"C005","product_id":"P005","quantity":2,"transaction_date":"2026-11-05","amount":159.98}
+{"transaction_id":"T006","customer_id":"C006","product_id":"P006","quantity":1,"transaction_date":"2026-11-06","amount":49.99}
+{"transaction_id":"T007","customer_id":"C001","product_id":"P002","quantity":1,"transaction_date":"2026-11-07","amount":599.99}
+{"transaction_id":"T008","customer_id":"C999","product_id":"P001","quantity":1,"transaction_date":"2026-11-08","amount":899.99}
+{"transaction_id":"T009","customer_id":"C002","product_id":"P003","quantity":-1,"transaction_date":"2026-11-09","amount":-149.50}
+{"transaction_id":"T010","customer_id":"C003","product_id":"P999","quantity":1,"transaction_date":"2026-11-10","amount":100.00}

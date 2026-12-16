@@ -1,0 +1,9 @@
+﻿customer_id,customer_name,email,country
+C001,Ahmed Khan,ahmed@example.com,Italy
+C002,Sara Ali,sara@example.com,Italy
+C003,John Smith,john@example.com,UK
+C004,Maria Rossi,maria@example.com,Italy
+C005,David Lee,david@example.com,USA
+C006,Fatima Noor,,Pakistan
+C007,James Wilson,james@example.com,UK
+C003,John Smith,john@example.com,UK
